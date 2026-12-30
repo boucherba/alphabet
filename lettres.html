@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4bbded">
+  <meta name="description" content="Apprends les lettres de A à Z avec des illustrations colorées et la prononciation en français.">
+  <title>Mon Abécédaire — De A à Z</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <main class="world" id="contenu">
+    <div class="scenery" aria-hidden="true">
+      <div class="rainbow"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="cloud cloud-c"></div>
+      <div class="hill hill-a"></div><div class="hill hill-b"></div><div class="hill hill-c"></div><div class="grass"></div>
+      <span class="decoration flowers">✿</span><span class="decoration flowers two">✿</span><span class="decoration flowers three">✿</span>
+      <span class="decoration book">📚</span><span class="decoration fox" style="--sprite: '17'"></span>
+    </div>
+    <header class="site-header">
+      <a href="index.html" class="brand" aria-label="Mon Abécédaire — Accueil">
+        <span class="brand-book" aria-hidden="true">📖</span>
+        <span><span class="brand-title" id="brand-title">Mon Abécédaire</span><span class="subtitle">De A à Z</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" data-nav="home"><span aria-hidden="true">⌂</span> Accueil</a>
+        <a href="lettres.html" data-nav="letters"><span aria-hidden="true">A-Z</span> Les lettres</a>
+        <a href="a-propos.html" data-nav="about"><span aria-hidden="true">ⓘ</span> À propos</a>
+      </nav>
+    </header>
+    <div id="app"></div>
+    <noscript><p class="notice">Active JavaScript dans ton navigateur pour jouer avec les lettres.</p></noscript>
+  </main>
+  <footer>Mon Abécédaire · Apprendre en s'amusant</footer>
+</body>
+</html>
