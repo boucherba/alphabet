@@ -1,8 +1,21 @@
-# 📚 Mon Abécédaire — De A à Z
+# 📚 Mon Abécédaire — De A à Z (V2)
 
 **Mon Abécédaire** est un site web éducatif et interactif en français qui permet aux enfants de découvrir les 26 lettres de l'alphabet, d'apprendre à reconnaître les majuscules et les minuscules, d'associer chaque lettre à un mot illustré et d'écouter sa prononciation.
 
 L'interface est conçue pour être simple, ludique, colorée et utilisable sur ordinateur, tablette et smartphone.
+
+## 🆕 Version 2 — Aperçu lors du partage du lien
+
+Cette version conserve toutes les fonctionnalités de la V1 et ajoute un aperçu enrichi :
+
+- Une image de couverture dédiée : `assets/partage-v2.jpg` (1200 × 630 pixels).
+- Un titre, une description en français et une image déclarés via les métadonnées Open Graph.
+- Des métadonnées Twitter Card pour les plateformes compatibles.
+- Des URL absolues adaptées au site : https://boucherba.github.io/alphabet/.
+
+Après publication, les applications de messagerie et réseaux sociaux compatibles peuvent afficher ces éléments lors du partage du lien. Celles-ci décident de la forme de l'aperçu et peuvent conserver en mémoire une ancienne version. Il est parfois nécessaire d'attendre, de partager le lien avec `?v=2` ou d'actualiser l'aperçu lorsque la plateforme propose cette option. Les prévisualisations ne sont pas garanties dans toutes les applications.
+
+**Mise à jour :** déposer tous les fichiers de la V2 à la racine du dépôt GitHub existant `alphabet`, en remplaçant les fichiers correspondants de la V1 et en ajoutant l'image de partage. Le site conserve la même adresse. Un changement de nom d'utilisateur ou de dépôt nécessite de modifier les URL absolues dans les quatre fichiers HTML.
 
 ## 🎯 Objectifs pédagogiques
 
@@ -160,7 +173,8 @@ mon-abecedaire/
 ├── script.js              # Données, interactions et synthèse vocale
 ├── assets/
 │   ├── illustrations.png # Planche des 26 illustrations
-│   └── favicon.svg        # Icône du site
+│   ├── favicon.svg        # Icône du site
+│   └── partage-v2.jpg     # Couverture de partage
 ├── .nojekyll              # Publication des fichiers statiques
 └── README.md              # Documentation du projet
 ```
